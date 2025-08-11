@@ -1,0 +1,63 @@
+# General build artifacts
+bin/
+build/
+dist/
+out/
+release/
+
+# Go build outputs
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go coverage and profiling
+coverage/
+coverage.out
+*.coverprofile
+*.cover
+*.cov
+*.prof
+*.pprof
+profile.out
+cpu.prof
+mem.prof
+
+# Logs and runtime files
+*.log
+*.pid
+*.seed
+*.tmp
+*.temp
+*~
+nohup.out
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*.orig
+.DS_Store
+
+# Environment & tooling
+.env
+.env.*
+.envrc
+.direnv/
+.cache/
+
+# Dependencies (uncomment if you do NOT commit vendor)
+# vendor/
+
+# Project-specific generated files
+cmd/scrapper/results.csv
+# In case binaries are built directly in cmd package dirs
+cmd/scrapper/scrapper
+
+# OS-specific
+Thumbs.db
+
